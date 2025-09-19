@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="84c01559-c9ad-42dc-b888-fef6d07a371b" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/backend/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/SummerApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/aspect/DataSourceAspect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/config/DataSourceConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/config/DynamicDataSource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/context/DynamicDataSourceContextHolder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/controller/AdController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/controller/FeedbackController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/controller/GoodsController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/controller/OrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/controller/ShoppingController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/dao/AdMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/dao/FeedbackMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/dao/GoodsMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/dao/OrderMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/dao/ShoppingMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/dao/UserMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/entity/Ad.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/entity/Feedback.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/entity/Goods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/entity/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/entity/Shopping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Ad/AdService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Ad/AdServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Feedback/FeedbackService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Feedback/FeedbackServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Goods/GoodsService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Goods/GoodsServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Order/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Order/OrderServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Shopping/ShoppingService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/Shopping/ShoppingServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/User/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/service/User/UserServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/utils/CommonResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/summer/utils/SwaggerConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/log4j2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/mappers/AdMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/mappers/FeedbackMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/mappers/GoodsMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/mappers/OrderMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/mappers/ShoppingMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/mappers/UserMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/test/java/org/summer/SummerApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/src/components/1.vue" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/src/components/Home.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/src/components/Home.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/src/components/Login.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/src/components/Login.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/src/main.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/src/main.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/src/router/router.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/src/router/router.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/src/views/Goods.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/src/views/Goods.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/src/views/User.vue" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/src/vite-env.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/src/vite-env.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/2025summer/tsconfig.app.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/2025summer/tsconfig.app.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/README.md" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/backend" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="32uqu6yBWDJFosrC6A2srWpaktR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/一些项目/bsc/111/基于SpringBoot+Vue的母婴购物平台&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.26927.53" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.26927.53" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="84c01559-c9ad-42dc-b888-fef6d07a371b" name="更改" comment="" />
+      <created>1758281024863</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1758281024863</updated>
+      <workItem from="1758281026041" duration="924000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
